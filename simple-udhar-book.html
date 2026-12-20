@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Udhar Book — SDN App Studio</title>
+  <meta name="description" content="Simple Udhar Book: 100% offline personal and shop udhar khata app in English and Hindi." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top right, #261447 0%, #0E0C15 55%);
+      color: #F5F3FF;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .back-link {
+      color: #C4A7FA;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .back-link:hover { text-decoration: underline; }
+    nav a {
+      color: #C4A7FA;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-left: 18px;
+    }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      background: #1A1628;
+      border: 1px solid #2D2840;
+      border-radius: 22px;
+      padding: 34px 30px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      background: #112A1E;
+      color: #4ADE80;
+      border: 1px solid #1E5137;
+      border-radius: 999px;
+      padding: 4px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+    .hero p {
+      margin: 0 0 22px;
+      color: #B3ACC7;
+      font-size: 16px;
+      max-width: 640px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #C4A7FA;
+      color: #151023;
+    }
+    .btn-outline {
+      border: 1px solid #433B63;
+      color: #F5F3FF;
+      background: #221D34;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: #1A1628;
+      border: 1px solid #2D2840;
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: #E9D5FF;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #B3ACC7;
+    }
+    footer {
+      border-top: 1px solid #2D2840;
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      color: #7E7894;
+    }
+    footer a {
+      color: #C4A7FA;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="back-link" href="index.html">&larr; SDN App Studio</a>
+      <nav>
+        <a href="simple-udhar-book-privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:sdnappstudio@gmail.com">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">100% OFFLINE &bull; ENGLISH &amp; हिंदी</div>
+      <h1>Simple Udhar Book</h1>
+      <p>
+        A fast, clean, and private udhar &amp; khata book for personal lending and local shops.
+        All your records stay safely on your phone with zero account sign-up and zero cloud tracking.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sdnappstudio.simpleudharbook.app">
+          Get on Google Play
+        </a>
+        <a class="btn btn-outline" href="simple-udhar-book-privacy-policy.html">
+          Read Privacy Policy
+        </a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Personal &amp; Shop Modes</h3>
+        <p>Track personal udhar with friends and family, or switch to Shop / Business mode with separate Customers and Suppliers tabs.</p>
+      </div>
+      <div class="card">
+        <h3>Simple Interest &amp; Due Reminders</h3>
+        <p>Optional simple monthly interest (shown separately from principal), overdue filters, and offline local due date reminders.</p>
+      </div>
+      <div class="card">
+        <h3>PDF Statements &amp; Backup</h3>
+        <p>Share clear WhatsApp text or PDF statements, edit entries with Revision History, and export/restore offline JSON backups anytime.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 SDN App Studio</span>
+      <span>
+        <a href="simple-udhar-book-privacy-policy.html">Privacy Policy</a>
+        &nbsp;&bull;&nbsp;
+        <a href="mailto:sdnappstudio@gmail.com">sdnappstudio@gmail.com</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
