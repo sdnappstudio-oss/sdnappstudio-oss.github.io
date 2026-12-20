@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SDN App Studio — Simple Udhar Book</title>
-  <meta name="description" content="SDN App Studio builds simple, privacy-first offline Android apps — starting with Simple Udhar Book for personal and shop khata management." />
+  <title>SDN App Studio — Simple, Offline-First Android Apps</title>
+  <meta name="description" content="SDN App Studio builds clean, lightweight, privacy-first Android apps." />
   <style>
     * { box-sizing: border-box; }
     body {
@@ -16,7 +16,7 @@
       min-height: 100vh;
     }
     .wrap {
-      max-width: 880px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 32px 20px 56px;
     }
@@ -24,7 +24,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 44px;
+      margin-bottom: 40px;
       flex-wrap: wrap;
       gap: 12px;
     }
@@ -33,20 +33,22 @@
       align-items: center;
       gap: 12px;
       font-weight: 700;
-      font-size: 18px;
+      font-size: 19px;
       color: #F5F3FF;
+      text-decoration: none;
     }
     .studio-badge {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
       background: linear-gradient(135deg, #6D28D9, #3B0764);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 20px;
+      font-size: 16px;
       color: #FFFFFF;
+      letter-spacing: 0.5px;
       box-shadow: 0 4px 16px rgba(109, 40, 217, 0.4);
     }
     nav a {
@@ -57,82 +59,116 @@
       margin-left: 18px;
     }
     nav a:hover { text-decoration: underline; }
-    .hero {
-      background: #1A1628;
-      border: 1px solid #2D2840;
-      border-radius: 22px;
-      padding: 36px 32px;
-      margin-bottom: 28px;
+    .intro {
+      margin-bottom: 34px;
     }
-    .pill {
-      display: inline-block;
-      background: #112A1E;
-      color: #4ADE80;
-      border: 1px solid #1E5137;
-      border-radius: 999px;
-      padding: 4px 13px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      margin-bottom: 14px;
-    }
-    h1 {
-      margin: 0 0 10px;
+    .intro h1 {
+      margin: 0 0 8px;
       font-size: 32px;
       line-height: 1.2;
       color: #FFFFFF;
     }
-    .hero p {
-      margin: 0 0 22px;
+    .intro p {
+      margin: 0;
       color: #B3ACC7;
       font-size: 16px;
-      max-width: 640px;
+      max-width: 620px;
     }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 20px;
-      border-radius: 999px;
-      font-size: 14px;
+    .section-label {
+      font-size: 12px;
       font-weight: 700;
-      text-decoration: none;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #9C97B0;
+      margin: 0 0 14px;
     }
-    .btn-primary {
-      background: #C4A7FA;
-      color: #151023;
-    }
-    .btn-outline {
-      border: 1px solid #433B63;
-      color: #F5F3FF;
-      background: #221D34;
-    }
-    .grid {
+    .apps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin-bottom: 32px;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 18px;
+      margin-bottom: 44px;
     }
-    .card {
+    .app-tile {
+      display: flex;
+      flex-direction: column;
       background: #1A1628;
       border: 1px solid #2D2840;
-      border-radius: 16px;
-      padding: 20px;
+      border-radius: 20px;
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
     }
-    .card h3 {
-      margin: 0 0 6px;
-      font-size: 16px;
-      color: #E9D5FF;
+    .app-tile:hover {
+      transform: translateY(-3px);
+      border-color: #C4A7FA;
+      background: #211B33;
     }
-    .card p {
-      margin: 0;
+    .tile-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #6D28D9, #3B0764);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(109, 40, 217, 0.35);
+    }
+    .tile-title {
+      margin: 0 0 3px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .tile-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #4ADE80;
+      background: #112A1E;
+      border: 1px solid #1E5137;
+      border-radius: 999px;
+      padding: 2px 9px;
+    }
+    .tile-desc {
+      margin: 0 0 18px;
       font-size: 14px;
       color: #B3ACC7;
+      flex: 1;
+    }
+    .tile-cta {
+      font-size: 13px;
+      font-weight: 700;
+      color: #C4A7FA;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .app-tile-soon {
+      background: rgba(26, 22, 40, 0.45);
+      border: 1px dashed #2D2840;
+      border-radius: 20px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #7E7894;
+      font-size: 14px;
+    }
+    .app-tile-soon strong {
+      color: #B3ACC7;
+      font-size: 15px;
+      margin-bottom: 4px;
     }
     footer {
       border-top: 1px solid #2D2840;
@@ -154,55 +190,53 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="studio">
-        <div class="studio-badge">₹</div>
+      <a class="studio" href="index.html">
+        <div class="studio-badge">SDN</div>
         <span>SDN App Studio</span>
-      </div>
+      </a>
       <nav>
-        <a href="simple-udhar-book-privacy-policy.html">Privacy Policy</a>
         <a href="mailto:sdnappstudio@gmail.com">Contact</a>
       </nav>
     </header>
 
-    <section class="hero">
-      <div class="pill">100% OFFLINE &bull; ANDROID APP</div>
-      <h1>Simple Udhar Book</h1>
+    <section class="intro">
+      <h1>Simple, Privacy-First Apps</h1>
       <p>
-        A fast, clean, and private udhar &amp; khata book for personal lending and local shops —
-        available in English and Hindi (हिंदी). All your records stay safely on your phone with
-        zero account sign-up and zero cloud tracking.
+        We build lightweight, offline-first Android applications designed to solve everyday problems
+        cleanly — without clutter, forced logins, or hidden tracking.
       </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sdnappstudio.simpleudharbook.app">
-          Get on Google Play
-        </a>
-        <a class="btn btn-outline" href="simple-udhar-book-privacy-policy.html">
-          Read Privacy Policy
-        </a>
-      </div>
     </section>
 
-    <section class="grid">
-      <div class="card">
-        <h3>Personal &amp; Shop Modes</h3>
-        <p>Track personal udhar with friends and family, or switch to Shop / Business mode with separate Customers and Suppliers tabs.</p>
-      </div>
-      <div class="card">
-        <h3>Simple Interest &amp; Due Reminders</h3>
-        <p>Optional simple monthly interest (shown separately from principal), overdue filters, and offline local due date reminders.</p>
-      </div>
-      <div class="card">
-        <h3>PDF Statements &amp; Backup</h3>
-        <p>Share clear WhatsApp text or PDF statements, edit entries with Revision History, and export/restore offline JSON backups anytime.</p>
+    <p class="section-label">Our Applications</p>
+
+    <section class="apps-grid">
+      <!-- App Tile 1: Simple Udhar Book -->
+      <a class="app-tile" href="simple-udhar-book.html">
+        <div class="tile-top">
+          <div class="app-icon">₹</div>
+          <div>
+            <h2 class="tile-title">Simple Udhar Book</h2>
+            <span class="tile-tag">100% Offline • Android</span>
+          </div>
+        </div>
+        <p class="tile-desc">
+          Personal and shop udhar khata in English &amp; Hindi — with simple interest, due date
+          reminders, PDF statements, and local backup &amp; restore.
+        </p>
+        <span class="tile-cta">View App Details &amp; Privacy Policy &rarr;</span>
+      </a>
+
+      <!-- Placeholder for future apps -->
+      <div class="app-tile-soon">
+        <strong>More apps coming soon</strong>
+        Stay tuned for upcoming simple, offline-friendly tools from SDN App Studio.
       </div>
     </section>
 
     <footer>
       <span>&copy; 2026 SDN App Studio. All rights reserved.</span>
       <span>
-        <a href="simple-udhar-book-privacy-policy.html">Simple Udhar Book Privacy Policy</a>
-        &nbsp;&bull;&nbsp;
-        <a href="mailto:sdnappstudio@gmail.com">sdnappstudio@gmail.com</a>
+        Support: <a href="mailto:sdnappstudio@gmail.com">sdnappstudio@gmail.com</a>
       </span>
     </footer>
   </div>
